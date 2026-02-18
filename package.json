@@ -1,0 +1,16 @@
+{
+  "name": "wallet-life-cycle",
+  "version": "1.0.0",
+  "description": "Wallet lifecycle management",
+  "main": "new.js",
+  "scripts": {
+    "start": "node new.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ethers": "^6.16.0",
+    "ethersjs": "^0.0.1-security"
+  }
+}
